@@ -1,0 +1,3 @@
+Relatório 21/10
+
+aprendemos como criar conta, logar e adicionar projetos no GitHub. de tarefa tivemos que envbia resse relatório para o professor através do git para testarmos o que foi feitSo em aula
